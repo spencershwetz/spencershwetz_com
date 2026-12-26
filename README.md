@@ -1,3 +1,12 @@
+# spencershwetz.com
+
+The live site uses Astro Nano. The [Pages workflow](.github/workflows/deploy.yml)
+builds `v4` with Node 22 and npm. Run `npm ci` and `npm run build` to verify the
+current site locally. Use `package-lock.json` for dependency reviews against this
+workflow. The older Quartz site and Docker publishing workflow have been removed.
+
+## Upstream theme notes
+
 ![Astro Nano](_astro_nano.png)
 
 Astro Nano is a static, minimalist, lightweight, lightning fast portfolio and blog theme.
