@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Relay Support | Relay VPN Switcher</title>
+<link rel="icon" href="../relay.png">
+<style>
+:root {color-scheme:light dark;--paper:#fffdf7;--ink:#152e31;--line:#ccdad4;--link:#00665d}
+* {box-sizing:border-box}
+body {font:1.1rem/1.57 system-ui,sans-serif;background:var(--paper);color:var(--ink);max-width:44rem;margin:0 auto;padding:clamp(1.25rem,5vw,3rem);overflow-wrap:anywhere}
+header,footer {display:flex;align-items:center;flex-wrap:wrap;gap:1rem;font-size:1rem}
+header {border-bottom:1px solid var(--line);padding-bottom:1.25rem}
+header img {border-radius:22%}
+header strong {margin-right:auto}
+main {margin:2.25rem 0}
+h1,h2 {line-height:1.15;letter-spacing:-.035em}
+h1 {font-size:clamp(2.25rem,7vw,3.1rem);margin-bottom:.65rem}
+h2 {font-size:1.38rem;margin:1.75rem 0 .4rem}
+p {margin:.3rem 0}
+a {color:var(--link);text-underline-offset:.18em}
+footer {border-top:1px solid var(--line);padding-top:1.25rem}
+@media (prefers-color-scheme:dark){:root {--paper:#102829;--ink:#fffdf7;--line:#466765;--link:#8de7d3}}
+</style>
+</head>
+<body>
+<header><img src="../relay.png" width="52" height="52" alt=""><strong>Relay VPN Switcher</strong><a href="../privacy/index.html">Privacy Policy</a></header>
+<main>
+<h1>Relay Support</h1>
+<p>Need help or have an idea? Email <a href="mailto:buffers-deposit-8v@icloud.com">buffers-deposit-8v@icloud.com</a> or open Settings in Relay to request a feature or report an issue. Leave out keys, profiles, network names, and server addresses.</p>
+<h2>Set up a connection</h2>
+<p>Choose Continue, then Allow to add the required VPN configuration. If you declined, choose Try Again. Import a WireGuard .conf file for each connection you want to use. Turn on Automatic VPN when ready. This can disconnect another VPN.</p>
+<h2>Choose a profile by network</h2>
+<p>Open Wi-Fi, import a default, then assign other profiles to exact network names. On Mac, allow Location Services to match Wi-Fi names. Ethernet rules match the adapter. Unrecognized names use the default.</p>
+<h2>Choose when to connect</h2>
+<p>Turn off Automatic VPN to edit Settings → On Demand. Choose all Wi-Fi networks, only listed networks, or all except listed networks. You can also turn off Wi-Fi, cellular on iPhone, or Ethernet on Mac. Save, then turn Automatic VPN back on. Excluded networks bypass Relay even if they have a profile.</p>
+<h2>Check the connection</h2>
+<p>Check the active profile and last handshake after sending traffic. If a handshake never appears, confirm the server and keys with your VPN administrator. Relay does not provide a VPN server.</p>
+<h2>Remove a profile</h2>
+<p>Turn off Automatic VPN, open the profile menu and choose Remove. Your original file stays in place.</p>
+</main>
+<footer><a href="../privacy/index.html">Privacy Policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Terms of Use</a></footer>
+</body>
+</html>
